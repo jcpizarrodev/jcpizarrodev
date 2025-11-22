@@ -43,7 +43,7 @@ Registro de incidencias y herramientas para soporte interno.
 
 ## Conecta conmigo
 Email: 	jcpizarro.dev@gmail.com
-GitHub: https://github.com/jcpizarrodev/juanpizarrodev
+GitHub: https://github.com/jcpizarrodev
 
 
 ---
